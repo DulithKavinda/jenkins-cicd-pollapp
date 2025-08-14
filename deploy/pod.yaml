@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: poll-app
+spec:
+  containers:
+  - name: poll-app
+    image: dulithkavinda/poll-app:v1
+    ports:
+    - containerPort: 5000

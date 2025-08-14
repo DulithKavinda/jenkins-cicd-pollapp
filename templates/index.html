@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Poll App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Do you like this poll?</h1>
+
+        <form method="POST">
+            <button type="submit" name="choice" value="yes">👍 Yes</button>
+            <button type="submit" name="choice" value="no">👎 No</button>
+        </form>
+
+        <h2>Results</h2>
+        <p>Yes: {{ votes['yes'] }}</p>
+        <p>No: {{ votes['no'] }}</p>
+    </div>
+</body>
+</html>
